@@ -61,7 +61,7 @@ The bot is intended for users who meet Discord's minimum age in their country.
 
 ## 8. Changes
 
-We may update this policy. The date at the top shows the latest version; significant changes will be announced in the [official RetroBuddy Discord server](INVITE_URL).
+We may update this policy. The date at the top shows the latest version; significant changes will be announced in the [official RetroBuddy Discord server](https://discord.gg/wMP2tafrYY).
 
 ## 9. Contact
 

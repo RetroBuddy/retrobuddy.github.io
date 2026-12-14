@@ -54,7 +54,7 @@ How we handle data is described in the [RetroBuddy Privacy Policy]({{ '/privacy/
 
 ## 9. Changes
 
-We may update these terms. The date at the top shows the latest version, and significant changes will be announced in the [official RetroBuddy Discord server](INVITE_URL). Continued use after an update means you accept the new version.
+We may update these terms. The date at the top shows the latest version, and significant changes will be announced in the [official RetroBuddy Discord server](https://discord.gg/wMP2tafrYY). Continued use after an update means you accept the new version.
 
 ## 10. Law and contact
 

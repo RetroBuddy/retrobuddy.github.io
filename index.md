@@ -9,7 +9,7 @@ A Discord bot for RetroAchievements communities: server challenges, races and ra
 
 - [Terms of Service]({{ '/terms/' | relative_url }})
 - [Privacy Policy]({{ '/privacy/' | relative_url }})
-- [Official Discord server](INVITE_URL)
+- [Official Discord server](https://discord.gg/wMP2tafrYY)
 - Contact: [retrobuddy.support@gmail.com](mailto:retrobuddy.support@gmail.com)
 
 RetroBuddy is not affiliated with, endorsed by or sponsored by Discord or RetroAchievements.
