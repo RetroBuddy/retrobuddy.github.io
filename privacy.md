@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # RetroBuddy Privacy Policy
 
-*Last updated: December 14, 2026*
+*Last updated: December 17, 2026*
 
 RetroBuddy ("the bot") is a Discord bot for RetroAchievements communities, operated by Trox ("we"). This policy explains what data the bot stores, why, and how you can delete it. RetroBuddy is not affiliated with Discord or RetroAchievements.
 
@@ -19,7 +19,7 @@ RetroBuddy ("the bot") is a Discord bot for RetroAchievements communities, opera
 - If you join a server event (challenge, race or raid): the event, your Discord user ID, the RA user ID you joined with, and when you joined or left. For a race, also your status, place and finish time; for a raid, the achievements that counted as damage (achievement, game, points and date).
 - The RA username of every RA account that appears in an event or a badge, kept once per account and refreshed when the account is linked again.
 - If you earn a challenge, race or raid badge: the badge, the event, your RA user ID, your Discord user ID and the date. If a badge is removed, we store when and whether it was the account owner or a server administrator (never which administrator).
-- If you have a linked RA account: which of the bot's servers you are a member of (for the server rankings) and whether you chose not to appear in a server's rankings; and your public RA totals (hardcore points, number of games mastered and beaten, per console, with the dates used to break ties), refreshed from the RA API every few hours, or within minutes of a points change if you follow the bot's RA account.
+- If you have a linked RA account: which of the bot's servers you are a member of (for the server rankings) and whether you chose not to appear in a server's rankings; and your public RA progress (hardcore points, and for each game in the bot's catalog that you played: achievements earned in hardcore and softcore, beaten and mastery awards with their dates, and the date of your last achievement), refreshed from the RA API every few hours, or within minutes of a points change if you follow the bot's RA account.
 - If you turn off event notices with `/reminders`: your Discord user ID and the kind of event (challenge, race or raid) you turned off. No linked RA account is needed.
 - If you turn on the achievement live feed in a server with `/live-feed-me`: that server, when you turned it on, and where the bot stopped reading your recent RA achievements (so nothing is announced twice).
 - If you have a linked RA account and follow the bot's RA account (so that your single achievements are announced and your server ranking data stays up to date), whether or not you use the live feed: your RA user ID, your hardcore point total as last seen (checked every 30 seconds to 5 minutes) and since when you follow it. These are deleted when you stop following the bot's account or unlink. The bot's follower list is public on RetroAchievements: anyone there can see that you follow it, though not in which servers you use it.
@@ -35,7 +35,7 @@ We do not store message content, your Discord username, avatar, IP address or RA
 
 ## 3. How we use it
 
-Only to provide the bot's features: verifying that an RA account is yours, running events, announcing achievements, awarding badges, activating paid plans, showing profiles, progress and server rankings, and applying server settings. Server rankings are visible to the members of that server. To do this the bot queries the public RetroAchievements API with your RA username or ID. Profile responses are cached in memory for a few minutes to limit requests. We do not sell or share your data, use it for advertising, or train AI models on it.
+Only to provide the bot's features: verifying that an RA account is yours, running events, announcing achievements, awarding badges, activating paid plans, showing profiles, progress, comparisons and server rankings, and applying server settings. Server rankings, comparisons between members and the list of members who played a game are visible to the members of that server. To do this the bot queries the public RetroAchievements API with your RA username or ID. Profile responses are cached in memory for a few minutes to limit requests. We do not sell or share your data, use it for advertising, or train AI models on it.
 
 ## 4. Third parties
 
